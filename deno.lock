@@ -1,0 +1,38 @@
+{
+  "version": "5",
+  "specifiers": {
+    "jsr:@hono/hono@^4.10.1": "4.10.1",
+    "npm:@faker-js/faker@^10.1.0": "10.1.0",
+    "npm:@types/node@*": "24.2.0",
+    "npm:mimicry-js@^1.3.0": "1.3.0"
+  },
+  "jsr": {
+    "@hono/hono@4.10.1": {
+      "integrity": "cea3f17677afcd84a654cd1633c136e6bb2220bfa512fdac56614bb97c39fdbf"
+    }
+  },
+  "npm": {
+    "@faker-js/faker@10.1.0": {
+      "integrity": "sha512-C3mrr3b5dRVlKPJdfrAXS8+dq+rq8Qm5SNRazca0JKgw1HQERFmrVb0towvMmw5uu8hHKNiQasMaR/tydf3Zsg=="
+    },
+    "@types/node@24.2.0": {
+      "integrity": "sha512-3xyG3pMCq3oYCNg7/ZP+E1ooTaGB4cG8JWRsqqOYQdbWNY4zbaV0Ennrd7stjiJEFZCaybcIgpTjJWHRfBSIDw==",
+      "dependencies": [
+        "undici-types"
+      ]
+    },
+    "mimicry-js@1.3.0": {
+      "integrity": "sha512-sK1rzKw3jLMgx2vOYmBFHCMUk8HNsXbsQdLtgeJpGtlKMjKDJTtXSWHaWzwr/ILQEifq6M4EoG6uq6w9NmuGBQ=="
+    },
+    "undici-types@7.10.0": {
+      "integrity": "sha512-t5Fy/nfn+14LuOc2KNYg75vZqClpAiqscVvMygNnlsHBFpSXdJaYtXMcdNLpl/Qvc3P2cB3s6lOV51nqsFq4ag=="
+    }
+  },
+  "workspace": {
+    "dependencies": [
+      "jsr:@hono/hono@^4.10.1",
+      "npm:@faker-js/faker@^10.1.0",
+      "npm:mimicry-js@^1.3.0"
+    ]
+  }
+}
